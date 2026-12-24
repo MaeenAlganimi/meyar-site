@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Meyar">
+  <title>Meyar</title>
+  <rect width="512" height="512" fill="#0015FC"/>
+  <path fill="#FFFFFF" d="M0 234.11 L56.54 234.11 L56.54 151.28 L113.09 114.58 L181.54 69.94 L181.54 0 L0 118.05 Z" transform="translate(97.28 138.94)"/>
+  <path fill="#FFFFFF" d="M124.99 234.11 L184.51 234.11 L184.51 152.77 L260.9 103.17 L260.9 234.11 L317.44 234.11 L317.44 0 L161.7 101.18 L124.99 124.99 Z" transform="translate(97.28 138.94)"/>
+</svg>
